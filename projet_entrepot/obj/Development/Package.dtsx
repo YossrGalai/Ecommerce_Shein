@@ -1,0 +1,2112 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/27/2025 11:30:28 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="YOSSR_GALAI"
+  DTS:CreatorName="YOSSR_GALAI\yossr"
+  DTS:DTSID="{186FC670-68E5-47CE-8CD1-36B1268A0877}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5685.2"
+  DTS:LocaleID="8192"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionBuild="29"
+  DTS:VersionGUID="{7C82F3A8-2159-4F79-A69E-25372D9051B8}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Gestionnaire de connexions de fichiers plats]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{83B4F401-4C44-45E9-A76C-35F5B8B9D752}"
+      DTS:ObjectName="Gestionnaire de connexions de fichiers plats">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="8192"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="C:\projet_entrepot\Ecommerce_DW\data\shein_sample.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="2000"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="url"
+              DTS:DTSID="{70C57D6B-1C9B-4512-9DAA-1EBFC209F01E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="2000"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="name"
+              DTS:DTSID="{3BDE13AA-FA26-4698-9371-7B37C0812688}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="1000"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="sku"
+              DTS:DTSID="{5D43DADA-6700-41F1-940E-AF2E633989DE}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="price"
+              DTS:DTSID="{7BA0C4C2-A817-4585-91A3-10F335428CBE}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="500"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="size"
+              DTS:DTSID="{6D2B3FAB-8DD9-4606-A3F9-BA21E4CF17AB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="2000"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="brand"
+              DTS:DTSID="{3D6ABA89-E913-4E6F-A999-19BDD6A5C55C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:DataType="302"
+              DTS:TextQualified="True"
+              DTS:ObjectName="description"
+              DTS:DTSID="{A74658B7-5FD0-4235-80E8-336E7DC63C89}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:DataType="302"
+              DTS:TextQualified="True"
+              DTS:ObjectName="images"
+              DTS:DTSID="{6F5668DC-1549-4907-B91D-6AE39E4422A6}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Gestionnaire de connexions de fichiers plats 1]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{199B0EB3-4C98-40F9-A321-EC47F47FECA9}"
+      DTS:ObjectName="Gestionnaire de connexions de fichiers plats 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="8192"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="C:\projet_entrepot\Ecommerce_DW\data\shein_infos.txt">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="2000"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 0"
+              DTS:DTSID="{2ADEB8DB-892A-431B-ABF8-4D11C90D4989}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="2000"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 1"
+              DTS:DTSID="{19925BF7-81D3-4D03-A6D8-A57EE9695E66}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="2000"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 2"
+              DTS:DTSID="{33383097-6322-4E5E-BBBC-38AAFC025602}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="200"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 3"
+              DTS:DTSID="{B4B571F4-6013-4E9B-B7EB-452EAB60301E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="200"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 4"
+              DTS:DTSID="{09A72DD8-9DD5-419D-9097-975D2CE824DB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 5"
+              DTS:DTSID="{8803E51B-EE2E-4355-970E-B79933438407}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 6"
+              DTS:DTSID="{41DFA8E1-BE6D-4AA0-B69A-F78D598FED3D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 7"
+              DTS:DTSID="{EA3ABAB0-E87B-46E2-9EF1-FF701503E883}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 8"
+              DTS:DTSID="{FABBAC0A-837A-4FED-934C-7886CA5CAC4C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:DataType="302"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 9"
+              DTS:DTSID="{C9ECF96A-CE1F-44E1-8D01-4FFE55363529}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 10"
+              DTS:DTSID="{F2DD63AE-328F-44AA-8A1E-D4A34ADBBD75}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 11"
+              DTS:DTSID="{9531E50A-CB71-44F4-B665-94E79F855B48}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="500"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 12"
+              DTS:DTSID="{1777D648-DA19-4B7D-AAB0-94200FBCAF4D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 13"
+              DTS:DTSID="{B19E80DC-2B97-4BCA-A8C9-1BD3E9AA0356}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 14"
+              DTS:DTSID="{FD92BEC3-08B0-4549-A3BB-677D19EBC281}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 15"
+              DTS:DTSID="{A55BC167-235C-4455-9324-B99D8ACFC9A9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 16"
+              DTS:DTSID="{7AC48CE5-BDE8-449A-8362-5BB316B2A3FB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 17"
+              DTS:DTSID="{2BEA799D-B742-493C-9CD0-6337C2E448A1}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 18"
+              DTS:DTSID="{BB3E5605-CB00-489D-8F04-FE109B317D15}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 19"
+              DTS:DTSID="{AEAA57E2-A6AA-4B31-8452-469D3AE01773}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:DataType="302"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 20"
+              DTS:DTSID="{82E930E3-1964-4F4A-AE99-70EB3B48F70B}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 21"
+              DTS:DTSID="{E503DD9F-5A5D-4078-B86A-3EACF07C5015}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 22"
+              DTS:DTSID="{BDFABA7C-881B-4D47-9632-916A729F9DD8}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 23"
+              DTS:DTSID="{149CCD59-5560-4C64-A80C-AFA811824821}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 24"
+              DTS:DTSID="{FEAD3DEB-C4A3-46A9-AE80-481618F17E8B}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 25"
+              DTS:DTSID="{B83ED4F2-8440-4C0A-9E26-81085A3FDE90}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Colonne 26"
+              DTS:DTSID="{ADA46B67-2951-4A79-8050-894B6A2D0BA7}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Tâche de flux de données"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Tâche de flux de données"
+      DTS:DTSID="{6DABAA42-C583-46F2-B96C-7F2AA07727E3}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Tâche de flux de données"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Tâche de flux de données\CSV Source"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Source du fichier plat;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;1"
+              description="Source du fichier plat"
+              localeId="8192"
+              name="CSV Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Spécifie si les colonnes dont la longueur est zéro sont traitées comme des valeurs NULL."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom d'une colonne de sortie contenant le nom du fichier. Si aucun nom n'est spécifié, aucune colonne de sortie contenant le nom du fichier ne sera générée."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Tâche de flux de données\CSV Source.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Gestionnaire de connexions de fichiers plats]"
+                  connectionManagerRefId="Package.ConnectionManagers[Gestionnaire de connexions de fichiers plats]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat]"
+                  name="Sortie de source de fichier plat">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[name]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[name]"
+                      length="2000"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[name]"
+                      name="name"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[sku]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[sku]"
+                      length="1000"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[sku]"
+                      name="sku"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[price]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[price]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[price]"
+                      name="price"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[size]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[size]"
+                      length="500"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[size]"
+                      name="size"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[brand]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[brand]"
+                      length="2000"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[brand]"
+                      name="brand"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[description]"
+                      codePage="65001"
+                      dataType="text"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[description]"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[description]"
+                      name="description"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[images]"
+                      codePage="65001"
+                      dataType="text"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[images]"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[images]"
+                      name="images"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[url]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[url]"
+                      length="2000"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[url]"
+                      name="url"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[url]"
+                      codePage="65001"
+                      dataType="str"
+                      length="2000"
+                      name="url" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[name]"
+                      codePage="65001"
+                      dataType="str"
+                      length="2000"
+                      name="name" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[sku]"
+                      codePage="65001"
+                      dataType="str"
+                      length="1000"
+                      name="sku" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[price]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="price" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[size]"
+                      codePage="65001"
+                      dataType="str"
+                      length="500"
+                      name="size" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[brand]"
+                      codePage="65001"
+                      dataType="str"
+                      length="2000"
+                      name="brand" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[description]"
+                      codePage="65001"
+                      dataType="text"
+                      name="description" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].ExternalColumns[images]"
+                      codePage="65001"
+                      dataType="text"
+                      name="images" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie d'erreur de source de fichier plat]"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de source de fichier plat">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie d'erreur de source de fichier plat].Columns[Colonne de sortie d'erreur de source de fichier plat]"
+                      codePage="1252"
+                      dataType="text"
+                      description="Colonne de sortie d'erreur de source de fichier plat"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie d'erreur de source de fichier plat].Columns[Colonne de sortie d'erreur de source de fichier plat]"
+                      name="Colonne de sortie d'erreur de source de fichier plat" />
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Tâche de flux de données\CSV_standardize_data"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonne dérivée;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;0"
+              description="Crée de nouvelles valeurs de colonne en appliquant des expressions aux colonnes d'entrée de transformation. Créez de nouvelles colonnes ou remplacez celles qui existent déjà. Par exemple, concaténez les valeurs de la colonne 'prénom' et de la colonne 'nom' pour créer une colonne 'nom complet'."
+              name="CSV_standardize_data"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Tâche de flux de données\CSV_standardize_data.Inputs[Entrée de colonne dérivée]"
+                  description="Entrée de la transformation de colonnes dérivées"
+                  name="Entrée de colonne dérivée">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\CSV_standardize_data.Inputs[Entrée de colonne dérivée].Columns[name_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="2000"
+                      cachedName="name"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[name]"
+                      name="name_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">[TRIM](#{Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[name]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TRIM(name_std)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\CSV_standardize_data.Inputs[Entrée de colonne dérivée].Columns[sku_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="1000"
+                      cachedName="sku"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[sku]"
+                      name="sku_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">[TRIM](#{Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[sku]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TRIM(sku_std)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\CSV_standardize_data.Inputs[Entrée de colonne dérivée].Columns[price_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="price"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[price]"
+                      name="price_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">(DT_R8)[REPLACE](#{Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[price]},",",".")</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_R8)REPLACE(price_std,",",".")</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\CSV_standardize_data.Inputs[Entrée de colonne dérivée].Columns[size_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="500"
+                      cachedName="size"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[size]"
+                      name="size_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">[UPPER]([TRIM](#{Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[size]}))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">UPPER(TRIM(size_std))</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\CSV_standardize_data.Inputs[Entrée de colonne dérivée].Columns[brand_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="2000"
+                      cachedName="brand"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[brand]"
+                      name="brand_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">[TRIM](#{Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[brand]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TRIM(brand_std)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\CSV_standardize_data.Inputs[Entrée de colonne dérivée].Columns[url_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="2000"
+                      cachedName="url"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[url]"
+                      name="url_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">[TRIM](#{Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat].Columns[url]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TRIM(url_std)</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Tâche de flux de données\CSV_standardize_data.Outputs[Sortie de colonne dérivée]"
+                  description="Sortie par défaut de la transformation de colonnes dérivées"
+                  exclusionGroup="1"
+                  name="Sortie de colonne dérivée"
+                  synchronousInputId="Package\Tâche de flux de données\CSV_standardize_data.Inputs[Entrée de colonne dérivée]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Tâche de flux de données\CSV_standardize_data.Outputs[Sortie d'erreur de colonne dérivée]"
+                  description="Sortie d'erreur de la transformation de colonnes dérivées"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de colonne dérivée"
+                  synchronousInputId="Package\Tâche de flux de données\CSV_standardize_data.Inputs[Entrée de colonne dérivée]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV_standardize_data.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Tâche de flux de données\CSV_standardize_data.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\CSV_standardize_data.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Tâche de flux de données\CSV_standardize_data.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Tâche de flux de données\TXT source"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Source du fichier plat;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;1"
+              description="Source du fichier plat"
+              localeId="8192"
+              name="TXT source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Spécifie si les colonnes dont la longueur est zéro sont traitées comme des valeurs NULL."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom d'une colonne de sortie contenant le nom du fichier. Si aucun nom n'est spécifié, aucune colonne de sortie contenant le nom du fichier ne sera générée."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Tâche de flux de données\TXT source.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Gestionnaire de connexions de fichiers plats 1]"
+                  connectionManagerRefId="Package.ConnectionManagers[Gestionnaire de connexions de fichiers plats 1]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat]"
+                  name="Sortie de source de fichier plat">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[product_id_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 0]"
+                      length="2000"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[product_id_std]"
+                      name="product_id_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[name_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 1]"
+                      length="2000"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[name_std]"
+                      name="name_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[category_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 2]"
+                      length="2000"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[category_std]"
+                      name="category_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[size_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 3]"
+                      length="200"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[size_std]"
+                      name="size_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[color_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 4]"
+                      length="200"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[color_std]"
+                      name="color_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[price_current_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 5]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[price_current_std]"
+                      name="price_current_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[price_original_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 6]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[price_original_std]"
+                      name="price_original_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[currency_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 7]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[currency_std]"
+                      name="currency_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[discount_percent_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 8]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[discount_percent_std]"
+                      name="discount_percent_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[image_urls_std]"
+                      codePage="65001"
+                      dataType="text"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 9]"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[image_urls_std]"
+                      name="image_urls_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[stock_quantity_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 10]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[stock_quantity_std]"
+                      name="stock_quantity_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[stock_reserved_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 11]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[stock_reserved_std]"
+                      name="stock_reserved_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[rating_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 12]"
+                      length="500"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[rating_std]"
+                      name="rating_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[reviews_count_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 13]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[reviews_count_std]"
+                      name="reviews_count_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[supplier_id_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 14]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[supplier_id_std]"
+                      name="supplier_id_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[supplier_name_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 15]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[supplier_name_std]"
+                      name="supplier_name_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[supplier_country_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 16]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[supplier_country_std]"
+                      name="supplier_country_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[supplier_email_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 17]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[supplier_email_std]"
+                      name="supplier_email_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[weight_kg_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 18]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[weight_kg_std]"
+                      name="weight_kg_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[warehouse_location_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 19]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[warehouse_location_std]"
+                      name="warehouse_location_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[shipping_options_std]"
+                      codePage="65001"
+                      dataType="text"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 20]"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[shipping_options_std]"
+                      name="shipping_options_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[created_at_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 21]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[created_at_std]"
+                      name="created_at_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[last_update_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 22]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[last_update_std]"
+                      name="last_update_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[promo_code_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 23]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[promo_code_std]"
+                      name="promo_code_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[promo_discount_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 24]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[promo_discount_std]"
+                      name="promo_discount_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[promo_valid_until_std]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 25]"
+                      length="50"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[promo_valid_until_std]"
+                      name="promo_valid_until_std"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[Colonne 26]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 26]"
+                      length="255"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].Columns[Colonne 26]"
+                      name="Colonne 26"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 26]"
+                      codePage="65001"
+                      dataType="str"
+                      length="255"
+                      name="Colonne 26" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 0]"
+                      codePage="65001"
+                      dataType="str"
+                      length="2000"
+                      name="Colonne 0" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 1]"
+                      codePage="65001"
+                      dataType="str"
+                      length="2000"
+                      name="Colonne 1" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 2]"
+                      codePage="65001"
+                      dataType="str"
+                      length="2000"
+                      name="Colonne 2" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 3]"
+                      codePage="65001"
+                      dataType="str"
+                      length="200"
+                      name="Colonne 3" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 4]"
+                      codePage="65001"
+                      dataType="str"
+                      length="200"
+                      name="Colonne 4" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 5]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 5" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 6]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 6" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 7]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 7" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 8]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 8" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 9]"
+                      codePage="65001"
+                      dataType="text"
+                      name="Colonne 9" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 10]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 10" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 11]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 11" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 12]"
+                      codePage="65001"
+                      dataType="str"
+                      length="500"
+                      name="Colonne 12" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 13]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 13" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 14]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 14" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 15]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 15" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 16]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 16" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 17]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 17" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 18]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 18" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 19]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 19" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 20]"
+                      codePage="65001"
+                      dataType="text"
+                      name="Colonne 20" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 21]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 21" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 22]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 22" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 23]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 23" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 24]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 24" />
+                    <externalMetadataColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat].ExternalColumns[Colonne 25]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Colonne 25" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie d'erreur de source de fichier plat]"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de source de fichier plat">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie d'erreur de source de fichier plat].Columns[Colonne de sortie d'erreur de source de fichier plat]"
+                      codePage="1252"
+                      dataType="text"
+                      description="Colonne de sortie d'erreur de source de fichier plat"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie d'erreur de source de fichier plat].Columns[Colonne de sortie d'erreur de source de fichier plat]"
+                      name="Colonne de sortie d'erreur de source de fichier plat" />
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT source.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Tâche de flux de données\TXT source.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Tâche de flux de données\TXT_standardize_data"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonne dérivée;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;0"
+              description="Crée de nouvelles valeurs de colonne en appliquant des expressions aux colonnes d'entrée de transformation. Créez de nouvelles colonnes ou remplacez celles qui existent déjà. Par exemple, concaténez les valeurs de la colonne 'prénom' et de la colonne 'nom' pour créer une colonne 'nom complet'."
+              name="TXT_standardize_data"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée]"
+                  description="Entrée de la transformation de colonnes dérivées"
+                  name="Entrée de colonne dérivée">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée].Columns[product_id_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="2000"
+                      cachedName="product_id"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\272:invalid"
+                      name="product_id_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">[TRIM](#{Package\Tâche de flux de données\272:invalid})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TRIM(TXT_standardize_data.product_id_std)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée].Columns[name_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="2000"
+                      cachedName="name"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\273:invalid"
+                      name="name_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">[TRIM](#{Package\Tâche de flux de données\273:invalid})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TRIM(TXT_standardize_data.name_std)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée].Columns[category_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="2000"
+                      cachedName="category"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\274:invalid"
+                      name="category_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">[UPPER]([TRIM](#{Package\Tâche de flux de données\274:invalid}))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">UPPER(TRIM(TXT_standardize_data.category_std))</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée].Columns[size_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="200"
+                      cachedName="size"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\275:invalid"
+                      name="size_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">[UPPER]([TRIM](#{Package\Tâche de flux de données\275:invalid}))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">UPPER(TRIM(TXT_standardize_data.size_std))</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée].Columns[color_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="200"
+                      cachedName="color"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\276:invalid"
+                      name="color_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">[UPPER]([TRIM](#{Package\Tâche de flux de données\276:invalid}))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">UPPER(TRIM(TXT_standardize_data.color_std))</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée].Columns[price_current_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="price_current"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\277:invalid"
+                      name="price_current_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">(DT_R8)[REPLACE](#{Package\Tâche de flux de données\277:invalid},",",".")</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_R8)REPLACE(TXT_standardize_data.price_current_std,",",".")</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée].Columns[price_original_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="price_original"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\278:invalid"
+                      name="price_original_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">(DT_R8)[REPLACE](#{Package\Tâche de flux de données\277:invalid},",",".")</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_R8)REPLACE(TXT_standardize_data.price_current_std,",",".")</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée].Columns[currency_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="currency"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\279:invalid"
+                      name="currency_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">[UPPER]([TRIM](#{Package\Tâche de flux de données\279:invalid}))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">UPPER(TRIM(TXT_standardize_data.currency_std))</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée].Columns[discount_percent_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="discount_percent"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\280:invalid"
+                      name="discount_percent_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">(DT_R8)#{Package\Tâche de flux de données\280:invalid}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_R8)TXT_standardize_data.discount_percent_std</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée].Columns[stock_quantity_std]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="stock_quantity"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Tâche de flux de données\281:invalid"
+                      name="stock_quantity_std"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">(DT_I4)#{Package\Tâche de flux de données\281:invalid}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_I4)TXT_standardize_data.stock_quantity_std</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Tâche de flux de données\TXT_standardize_data.Outputs[Sortie de colonne dérivée]"
+                  description="Sortie par défaut de la transformation de colonnes dérivées"
+                  exclusionGroup="1"
+                  name="Sortie de colonne dérivée"
+                  synchronousInputId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Tâche de flux de données\TXT_standardize_data.Outputs[Sortie d'erreur de colonne dérivée]"
+                  description="Sortie d'erreur de la transformation de colonnes dérivées"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de colonne dérivée"
+                  synchronousInputId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Tâche de flux de données\TXT_standardize_data.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Tâche de flux de données\TXT_standardize_data.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Tâche de flux de données\TXT_standardize_data.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Tâche de flux de données.Paths[Sortie de source de fichier plat]"
+              endId="Package\Tâche de flux de données\CSV_standardize_data.Inputs[Entrée de colonne dérivée]"
+              name="Sortie de source de fichier plat"
+              startId="Package\Tâche de flux de données\CSV Source.Outputs[Sortie de source de fichier plat]" />
+            <path
+              refId="Package\Tâche de flux de données.Paths[Sortie de source de fichier plat1]"
+              endId="Package\Tâche de flux de données\TXT_standardize_data.Inputs[Entrée de colonne dérivée]"
+              name="Sortie de source de fichier plat"
+              startId="Package\Tâche de flux de données\TXT source.Outputs[Sortie de source de fichier plat]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Cette section CDATA contient des informations sur la disposition du package. Elle comprend des informations telles que les coordonnées (x,y), la largeur et la hauteur.-->
+<!--Si vous modifiez manuellement cette section et commettez une erreur, vous pouvez la supprimer. -->
+<!--Le package pourra toujours se charger normalement, mais les informations de disposition précédente seront perdues et le concepteur réorganisera automatiquement les éléments sur l'aire de conception.-->
+<Objects
+  Version="8">
+  <!--Chaque nœud ci-dessous contiendra des propriétés qui n'affectent pas le comportement d'exécution.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="200,41.6"
+          Id="Package\Tâche de flux de données"
+          TopLeft="100.71428592868,98.6470587370614" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Tâche de flux de données">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="132.8,41.6"
+          Id="Package\Tâche de flux de données\CSV Source"
+          TopLeft="145.499997913837,32.4999995976687" />
+        <NodeLayout
+          Size="131.2,41.6"
+          Id="Package\Tâche de flux de données\TXT source"
+          TopLeft="381.999994307756,28.9999995678663" />
+        <NodeLayout
+          Size="183.2,41.6"
+          Id="Package\Tâche de flux de données\CSV_standardize_data"
+          TopLeft="116.999998256564,139.999997913837" />
+        <NodeLayout
+          Size="183.2,41.6"
+          Id="Package\Tâche de flux de données\TXT_standardize_data"
+          TopLeft="355.999994695187,138.999997928739" />
+        <EdgeLayout
+          Id="Package\Tâche de flux de données.Paths[Sortie de source de fichier plat]"
+          TopLeft="210.249998085201,74.0999995976687">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,65.8999983161687"
+              Start="0,0"
+              End="0,58.3999983161687">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,58.3999983161687" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tâche de flux de données.Paths[Sortie de source de fichier plat1]"
+          TopLeft="447.599994501471,70.5999995678663">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,68.3999983608723"
+              Start="0,0"
+              End="0,60.8999983608723">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,60.8999983608723" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-8,22.4499991804361,16,16"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

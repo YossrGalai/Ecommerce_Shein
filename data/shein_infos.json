@@ -1,0 +1,273 @@
+{
+  "entrepot": "Shein Warehouse",
+  "version": "2.0.0",
+  "products": [
+    {
+      "product_id": "SH-010",
+      "name": "Robe d'été à imprimé floral",
+      "category": "Vêtements",
+      "size": ["S", "M", "L", "XL"],
+      "color": ["Rouge", "Bleu", "Jaune"],
+      "price": {
+        "current": 24.99,
+        "original": 34.99,
+        "currency": "EUR",
+        "discount_percent": 28
+      },
+      "image_urls": [
+        "https://example.com/robe10_main.jpg",
+        "https://example.com/robe10_side.jpg"
+      ],
+      "stock": [
+        {"size": "S", "color": "Rouge", "quantity": 25, "reserved": 3},
+        {"size": "M", "color": "Rouge", "quantity": 30, "reserved": 2},
+        {"size": "L", "color": "Bleu", "quantity": 15, "reserved": 1},
+        {"size": "XL", "color": "Jaune", "quantity": 10, "reserved": 0}
+      ],
+      "rating": 4.7,
+      "reviews_count": 1450,
+      "supplier": {
+        "supplier_id": "SUP-003",
+        "name": "Guangzhou Fashion Co.",
+        "country": "China",
+        "email": "contact@guangzhoufashion.com"
+      },
+      "logistics": {
+        "weight_kg": 0.35,
+        "warehouse_location": "Europe (FR)",
+        "shipping_options": ["Standard", "Express"]
+      },
+      "created_at": "2025-01-15",
+      "last_update": "2025-11-26",
+      "promotions": [
+        {"promo_code": "SUMMER25", "discount": 25, "valid_until": "2025-12-31"}
+      ]
+    },
+    {
+      "product_id": "SH-011",
+      "name": "T-shirt oversize graphique",
+      "category": "Vêtements",
+      "size": ["XS", "S", "M", "L"],
+      "color": ["Noir", "Blanc"],
+      "price": {
+        "current": 15.50,
+        "original": 20.00,
+        "currency": "EUR",
+        "discount_percent": 22
+      },
+      "image_urls": [
+        "https://example.com/tshirt11_main.jpg",
+        "https://example.com/tshirt11_back.jpg"
+      ],
+      "stock": [
+        {"size": "XS", "color": "Noir", "quantity": 40, "reserved": 5},
+        {"size": "M", "color": "Blanc", "quantity": 50, "reserved": 2}
+      ],
+      "rating": 4.4,
+      "reviews_count": 870,
+      "supplier": {
+        "supplier_id": "SUP-004",
+        "name": "Shenzhen Textile Ltd",
+        "country": "China",
+        "email": "support@shenzhentextile.com"
+      },
+      "logistics": {
+        "weight_kg": 0.18,
+        "warehouse_location": "Europe (PL)",
+        "shipping_options": ["Standard"]
+      },
+      "created_at": "2025-02-10",
+      "last_update": "2025-11-26",
+      "promotions": []
+    },
+    {
+      "product_id": "SH-012",
+      "name": "Sac à main minimaliste",
+      "category": "Accessoires",
+      "color": ["Noir", "Beige"],
+      "price": {
+        "current": 12.99,
+        "original": 18.99,
+        "currency": "EUR",
+        "discount_percent": 31
+      },
+      "image_urls": [
+        "https://example.com/sac12_main.jpg",
+        "https://example.com/sac12_side.jpg"
+      ],
+      "stock": [
+        {"color": "Noir", "quantity": 60, "reserved": 4},
+        {"color": "Beige", "quantity": 35, "reserved": 1}
+      ],
+      "rating": 4.6,
+      "reviews_count": 540,
+      "supplier": {
+        "supplier_id": "SUP-002",
+        "name": "Global Fashion Supplier",
+        "country": "China",
+        "email": "contact@globalfashion.com"
+      },
+      "logistics": {
+        "weight_kg": 0.55,
+        "warehouse_location": "Europe (DE)",
+        "shipping_options": ["Standard", "Express"]
+      },
+      "created_at": "2025-03-05",
+      "last_update": "2025-11-25",
+      "promotions": [
+        {"promo_code": "MINI20", "discount": 20, "valid_until": "2025-12-31"}
+      ]
+    },
+    {
+      "product_id": "SH-013",
+      "name": "Jean slim homme",
+      "category": "Vêtements",
+      "size": ["M", "L", "XL", "XXL"],
+      "color": ["Bleu", "Noir"],
+      "price": {
+        "current": 29.99,
+        "original": 39.99,
+        "currency": "EUR",
+        "discount_percent": 25
+      },
+      "image_urls": [
+        "https://example.com/jean13_main.jpg",
+        "https://example.com/jean13_side.jpg"
+      ],
+      "stock": [
+        {"size": "M", "color": "Bleu", "quantity": 50, "reserved": 5},
+        {"size": "L", "color": "Noir", "quantity": 30, "reserved": 3}
+      ],
+      "rating": 4.5,
+      "reviews_count": 980,
+      "supplier": {
+        "supplier_id": "SUP-003",
+        "name": "Guangzhou Fashion Co.",
+        "country": "China",
+        "email": "contact@guangzhoufashion.com"
+      },
+      "logistics": {
+        "weight_kg": 0.45,
+        "warehouse_location": "Europe (FR)",
+        "shipping_options": ["Standard", "Express"]
+      },
+      "created_at": "2025-03-10",
+      "last_update": "2025-11-27",
+      "promotions": [
+        {"promo_code": "JEAN20", "discount": 20, "valid_until": "2025-12-31"}
+      ]
+    },
+    {
+      "product_id": "SH-014",
+      "name": "Blouse en mousseline",
+      "category": "Vêtements",
+      "size": ["S", "M", "L"],
+      "color": ["Blanc", "Rose"],
+      "price": {
+        "current": 22.50,
+        "original": 32.00,
+        "currency": "EUR",
+        "discount_percent": 29
+      },
+      "image_urls": [
+        "https://example.com/blouse14_main.jpg",
+        "https://example.com/blouse14_side.jpg"
+      ],
+      "stock": [
+        {"size": "S", "color": "Blanc", "quantity": 40, "reserved": 2},
+        {"size": "M", "color": "Rose", "quantity": 25, "reserved": 1}
+      ],
+      "rating": 4.6,
+      "reviews_count": 650,
+      "supplier": {
+        "supplier_id": "SUP-004",
+        "name": "Shenzhen Textile Ltd",
+        "country": "China",
+        "email": "support@shenzhentextile.com"
+      },
+      "logistics": {
+        "weight_kg": 0.28,
+        "warehouse_location": "Europe (PL)",
+        "shipping_options": ["Standard"]
+      },
+      "created_at": "2025-04-05",
+      "last_update": "2025-11-26",
+      "promotions": []
+    },
+    {
+      "product_id": "SH-015",
+      "name": "Baskets sport homme",
+      "category": "Chaussures",
+      "size": ["40", "41", "42", "43", "44"],
+      "color": ["Noir", "Gris", "Bleu"],
+      "price": {
+        "current": 35.00,
+        "original": 50.00,
+        "currency": "EUR",
+        "discount_percent": 30
+      },
+      "image_urls": [
+        "https://example.com/basket15_main.jpg",
+        "https://example.com/basket15_side.jpg"
+      ],
+      "stock": [
+        {"size": "40", "color": "Noir", "quantity": 60, "reserved": 4},
+        {"size": "42", "color": "Gris", "quantity": 50, "reserved": 3}
+      ],
+      "rating": 4.7,
+      "reviews_count": 720,
+      "supplier": {
+        "supplier_id": "SUP-005",
+        "name": "Shenzhen Sports Co.",
+        "country": "China",
+        "email": "info@shenzhensports.com"
+      },
+      "logistics": {
+        "weight_kg": 0.75,
+        "warehouse_location": "Europe (DE)",
+        "shipping_options": ["Standard", "Express"]
+      },
+      "created_at": "2025-05-12",
+      "last_update": "2025-11-26",
+      "promotions": [
+        {"promo_code": "SPORT10", "discount": 10, "valid_until": "2025-12-31"}
+      ]
+    },
+    {
+      "product_id": "SH-016",
+      "name": "Sac à dos étudiant",
+      "category": "Accessoires",
+      "color": ["Bleu Marine", "Noir"],
+      "price": {
+        "current": 19.99,
+        "original": 29.99,
+        "currency": "EUR",
+        "discount_percent": 33
+      },
+      "image_urls": [
+        "https://example.com/sac16_main.jpg",
+        "https://example.com/sac16_side.jpg"
+      ],
+      "stock": [
+        {"color": "Bleu Marine", "quantity": 80, "reserved": 6},
+        {"color": "Noir", "quantity": 50, "reserved": 2}
+      ],
+      "rating": 4.6,
+      "reviews_count": 510,
+      "supplier": {
+        "supplier_id": "SUP-002",
+        "name": "Global Fashion Supplier",
+        "country": "China",
+        "email": "contact@globalfashion.com"
+      },
+      "logistics": {
+        "weight_kg": 0.60,
+        "warehouse_location": "Europe (FR)",
+        "shipping_options": ["Standard", "Express"]
+      },
+      "created_at": "2025-06-01",
+      "last_update": "2025-11-25",
+      "promotions": []
+    }
+  ]
+}

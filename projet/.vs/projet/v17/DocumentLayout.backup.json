@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\projet_entrepot\\Ecommerce_DW\\projet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E922334-DA36-4FAC-BADA-D7876515D5FF}|projet.csproj|c:\\projet_entrepot\\ecommerce_dw\\projet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E922334-DA36-4FAC-BADA-D7876515D5FF}|projet.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E922334-DA36-4FAC-BADA-D7876515D5FF}|projet.csproj|c:\\projet_entrepot\\ecommerce_dw\\projet\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E922334-DA36-4FAC-BADA-D7876515D5FF}|projet.csproj|solutionrelative:models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E922334-DA36-4FAC-BADA-D7876515D5FF}|projet.csproj|c:\\projet_entrepot\\ecommerce_dw\\projet\\models\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E922334-DA36-4FAC-BADA-D7876515D5FF}|projet.csproj|solutionrelative:models\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\projet_entrepot\\Ecommerce_DW\\projet\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\projet_entrepot\\Ecommerce_DW\\projet\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowB4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:46:15.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Produit.cs",
+              "DocumentMoniker": "C:\\projet_entrepot\\Ecommerce_DW\\projet\\models\\Produit.cs",
+              "RelativeDocumentMoniker": "models\\Produit.cs",
+              "ToolTip": "C:\\projet_entrepot\\Ecommerce_DW\\projet\\models\\Produit.cs",
+              "RelativeToolTip": "models\\Produit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:45:55.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\projet_entrepot\\Ecommerce_DW\\projet\\models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "models\\AppDbContext.cs",
+              "ToolTip": "C:\\projet_entrepot\\Ecommerce_DW\\projet\\models\\AppDbContext.cs",
+              "RelativeToolTip": "models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:44:43.618Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

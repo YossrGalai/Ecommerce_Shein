@@ -1,0 +1,8 @@
+C:\projet_entrepot\Ecommerce_DW\projet\obj\Debug\net8.0\projet.csproj.AssemblyReference.cache
+C:\projet_entrepot\Ecommerce_DW\projet\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\projet_entrepot\Ecommerce_DW\projet\obj\Debug\net8.0\projet.GeneratedMSBuildEditorConfig.editorconfig
+C:\projet_entrepot\Ecommerce_DW\projet\obj\Debug\net8.0\projet.AssemblyInfoInputs.cache
+C:\projet_entrepot\Ecommerce_DW\projet\obj\Debug\net8.0\projet.AssemblyInfo.cs
+C:\projet_entrepot\Ecommerce_DW\projet\obj\Debug\net8.0\projet.csproj.CoreCompileInputs.cache
+C:\projet_entrepot\Ecommerce_DW\projet\obj\Debug\net8.0\projet.MvcApplicationPartsAssemblyInfo.cs
+C:\projet_entrepot\Ecommerce_DW\projet\obj\Debug\net8.0\projet.MvcApplicationPartsAssemblyInfo.cache
